@@ -1,0 +1,22 @@
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environments
+.venv/
+venv/
+.env
+
+# Raw datasets
+data/raw/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Anaconda service files
+anaconda_projects/
